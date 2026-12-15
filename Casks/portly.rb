@@ -6,25 +6,25 @@ cask "portly" do
     end
   end
 
-  version "0.7.0"
+  version "0.7.1"
 
   on_macos do
     on_arm do
-      sha256 "76420d18a0eb44c1c687b5da574a4bdb74f04e9156d1a46e7498dacd2aade890"
+      sha256 "e22be929b84c450bf5941eb4d1358aa44b28f89f3713bc15d0b33a10e1d04ae4"
       url "https://github.com/velvet-tiger/portly/releases/download/v#{version}/portly_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "2a603fe870442bdb3d74a6b837466ca279be4c3b8a691ddb928b0e11f7756d3e"
+      sha256 "68b5da3e1992e30562633a293d5a161661060e49834eacab73b7f9ab4f55706f"
       url "https://github.com/velvet-tiger/portly/releases/download/v#{version}/portly_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1c83be5e30293c3418f21b025abc686a6093c73af92023cf0a6e39fb601d5737"
+      sha256 "a923a2b268adc5bfc381733cec6d2bab00de0a09efa68ffe6b17ce5a8471911b"
       url "https://github.com/velvet-tiger/portly/releases/download/v#{version}/portly_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "63395d7f658defea2ccbc40b1b3d4b39edfc128d2b78c3dbe3082dad4dd07f6c"
+      sha256 "171e494705273ecfb338d29340a41fa06a8264da46ea8ea2131d9886bd428d8d"
       url "https://github.com/velvet-tiger/portly/releases/download/v#{version}/portly_#{version}_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "portly" do
 
   binary "portly"
 
-  # No zap stanza required
+  zap :not_required
 end
